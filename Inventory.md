@@ -4,3 +4,4 @@
 |---------|------------|--------|-------|
 | 001 | Laptop | Available | PMO |
 | 002 | Projector | In Use | Admin |
+| 003 | Network Switch | Available | IT Team |
